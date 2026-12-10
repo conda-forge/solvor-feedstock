@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.0"
+  version: "1.0.1"
   python_min: "3.13"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/solvor/solvor-${{ version }}.tar.gz
-  sha256: 60f25f37fb9d6783e80c685419a889ca5d6e3bd725b4dce2f9d66ee5af83f1fe
+  sha256: fa14815794e087665cf6d9f4f5a0484f97a5da6ccb590f414c8b8434eb55af90
 
 build:
   number: 0
